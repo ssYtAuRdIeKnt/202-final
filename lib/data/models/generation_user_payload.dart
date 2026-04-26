@@ -1,5 +1,7 @@
 import 'activity_level.dart';
 
+/// DTO serialized to JSON for GymCycles `POST /api/.../cycle`.
+/// Field names match the Spring `User` entity (`benchPr`, `activityLevel`, …).
 final class GenerationUserPayload {
   const GenerationUserPayload({
     required this.name,

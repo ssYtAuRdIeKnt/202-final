@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import 'core/theme/app_theme.dart';
+import 'shared/theme/pt_theme.dart';
 import 'data/program_repository.dart';
-import 'presentation/cubit/program_generation_cubit.dart';
-import 'presentation/screens/home_dashboard_screen.dart';
+import 'cubit/program_generation_cubit.dart';
+import 'screens/home_dashboard_screen.dart';
 
 class PowerTrackApp extends StatelessWidget {
   const PowerTrackApp({super.key, required this.programRepository});
@@ -18,7 +18,7 @@ class PowerTrackApp extends StatelessWidget {
       child: MaterialApp(
         title: 'PowerTrack',
         debugShowCheckedModeBanner: false,
-        theme: AppTheme.dark(),
+        theme: PtTheme.light(),
         home: const HomeDashboardScreen(),
       ),
     );

@@ -1,7 +1,7 @@
 import 'package:equatable/equatable.dart';
 
-import '../../data/gym_cycles_api_client.dart';
-import '../../data/models/training_week.dart';
+import '../data/gym_cycles_api_client.dart';
+import '../data/models/training_week.dart';
 
 sealed class ProgramGenerationState extends Equatable {
   const ProgramGenerationState();

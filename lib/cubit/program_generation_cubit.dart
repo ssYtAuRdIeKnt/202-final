@@ -1,10 +1,11 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import '../../data/gym_cycles_api_client.dart';
-import '../../data/models/generation_user_payload.dart';
-import '../../data/program_repository.dart';
+import '../data/gym_cycles_api_client.dart';
+import '../data/models/generation_user_payload.dart';
+import '../data/program_repository.dart';
 import 'program_generation_state.dart';
 
+/// Coordinates async program generation; UI only listens to [ProgramGenerationState].
 final class ProgramGenerationCubit extends Cubit<ProgramGenerationState> {
   ProgramGenerationCubit(this._repository) : super(const ProgramGenerationInitial());
 
